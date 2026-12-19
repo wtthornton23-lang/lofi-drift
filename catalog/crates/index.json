@@ -1,0 +1,16 @@
+{
+  "loop": true,
+  "frozen": false,
+  "stations": {
+    "neon-pulse": {
+      "file": "crates/neon-pulse.json",
+      "tracks": 49,
+      "duration_s": 9536
+    },
+    "lofi-drift": {
+      "file": "crates/lofi-drift.json",
+      "tracks": 40,
+      "duration_s": 7041
+    }
+  }
+}

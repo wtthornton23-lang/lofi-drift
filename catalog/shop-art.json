@@ -1,0 +1,297 @@
+{
+  "_note": "Real art URLs pulled from source pages Curator already opened. No invented merch photos. No Kevin MacLeod art found on incompetech this pass. Shane Ivers site banner skipped (marketing graphic, not artist/cover).",
+  "items": [
+    {
+      "kind": "artist",
+      "artist": "HoliznaCC0",
+      "stations": [
+        "neon-pulse",
+        "lofi-drift"
+      ],
+      "url": "https://f4.bcbits.com/img/0025328144_23.jpg",
+      "page": "https://holiznacc0.bandcamp.com/"
+    },
+    {
+      "kind": "cover",
+      "artist": "HoliznaCC0",
+      "title": "Night Life",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=album_image%2FU8ens15QYoVmkVkyY7zFB3BbSxx3bQBqY94vY3tE.jpg",
+      "page": "https://freemusicarchive.org/music/holiznacc0/waves-of-nostalgia-2/night-life/"
+    },
+    {
+      "kind": "artist",
+      "artist": "1000 Handz",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://f4.bcbits.com/img/0038462892_23.jpg",
+      "page": "https://1000handz.bandcamp.com/"
+    },
+    {
+      "kind": "cover",
+      "artist": "1000 Handz",
+      "title": "Night Drive",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=track_image%2F9IDg267PGHsKTJbqytF6OM86fl7dI8pQyyR7FroN.png",
+      "page": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-synthwave-instrumentals/night-drive-4/"
+    },
+    {
+      "kind": "artist",
+      "artist": "JMHBM",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://f4.bcbits.com/img/0035732043_23.jpg",
+      "page": "https://johnathonhorner.bandcamp.com/"
+    },
+    {
+      "kind": "cover",
+      "artist": "JMHBM",
+      "title": "Outbyte",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=track_image%2F7KC6DQ77Ht18UyvTFckg7WIzaS2sWtLuKAhJIAIW.jpg",
+      "page": "https://freemusicarchive.org/music/beat-mekanik/single/outbyte/"
+    },
+    {
+      "kind": "artist",
+      "artist": "wekont",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=artist_image%2FVqNL1jZH7morxQJBwkcJjUQT8HIFkmGSfqLv6jrZ.jpg",
+      "page": "https://freemusicarchive.org/music/wekont/"
+    },
+    {
+      "kind": "cover",
+      "artist": "wekont",
+      "title": "Runner2088",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=track_image%2F2BLVvTHdIzHYirlyvmittPetGw5q0xRvgmpub5uY.jpg",
+      "page": "https://freemusicarchive.org/music/wekont/single/runner2088mp3/"
+    },
+    {
+      "kind": "artist",
+      "artist": "Rolemusic",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=images%2Fartists%2FRolemusic_-_2014110872413390.png",
+      "page": "https://freemusicarchive.org/music/Rolemusic/"
+    },
+    {
+      "kind": "artist",
+      "artist": "Lee Rosevere",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://f4.bcbits.com/img/0026009952_23.jpg",
+      "page": "https://leerosevere.bandcamp.com/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Lee Rosevere",
+      "title": "Going Home",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg",
+      "page": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/going-home-1/"
+    },
+    {
+      "kind": "artist",
+      "artist": "Broke For Free",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=artist_image%2FE0XCVaXi3oUHZIJJ90mqijoKKgMw3abve7Fd7Apv.jpg",
+      "page": "https://freemusicarchive.org/music/Broke_For_Free/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Broke For Free",
+      "title": "Petal album art",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=images%2Falbums%2FBroke_For_Free_-_Petal_-_2014062213216544.jpg",
+      "page": "https://freemusicarchive.org/music/Broke_For_Free/"
+    },
+    {
+      "kind": "artist",
+      "artist": "Loyalty Freak Music",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://f4.bcbits.com/img/a2703174189_5.jpg",
+      "page": "https://chezmonplaisir.bandcamp.com/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Loyalty Freak Music",
+      "title": "Coexistenz",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=images%2Ftracks%2FTrack_-_20170923132636904",
+      "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_01_Coexistenz/"
+    },
+    {
+      "kind": "artist",
+      "artist": "Jahzzar",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=images%2Fartists%2FJahzzar_-_20160323124322227.jpg",
+      "page": "https://freemusicarchive.org/music/Jahzzar/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Jahzzar",
+      "title": "Siesta / Travellers Guide",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=images%2Falbums%2FJahzzar_-_Travellers_Guide_-_20120326162547357.jpg",
+      "page": "https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/Siesta/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Art Flower",
+      "title": "Chilly FM",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=track_image%2FiJPfdYRR48C3cqqTi4YCzkcMq9fRVTzi95R3DnIj.jpg&width=400&height=400&type=track",
+      "page": "https://freemusicarchive.org/music/art-flower/new-road/art-flower-chilly-fm/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Art Flower",
+      "title": "Airport",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=track_image%2FppDtOc2xOhlYGlGNbhMJJUT6iErPeJXEYVFiybA8.jpg&width=400&height=400&type=track",
+      "page": "https://freemusicarchive.org/music/art-flower/new-road/art-flower-airport/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Art Flower",
+      "title": "Lonely Journey",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=track_image%2FfYbdvLdxKYhYQMzcfiKsEQ5wcLhNh9hdtcmDp5JR.jpg&width=400&height=400&type=track",
+      "page": "https://freemusicarchive.org/music/art-flower/new-road/art-flower-lonely-journey/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Art Flower",
+      "title": "Crispy z3ta",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=track_image%2FJ6ZARDLUgKNwwg7HbXK8chApldUDbO6sOWLlZbIm.jpg&width=400&height=400&type=track",
+      "page": "https://freemusicarchive.org/music/art-flower/new-road/art-flower-crispy-z3ta/"
+    },
+    {
+      "kind": "cover",
+      "artist": "SunnyScy",
+      "title": "Long Nights and Slow Drives",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=track_image%2FlsFgQJrXYko2vum8hTicuI52BVRSjVFRu1X4Xt8m.jpg&width=400&height=400&type=track",
+      "page": "https://freemusicarchive.org/music/sunnyscy/single/long-nights-and-slow-drives/"
+    },
+    {
+      "kind": "cover",
+      "artist": "SunnyScy",
+      "title": "Sunset Ride",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=track_image%2FCEzoosuD4dGTjfRznhOcS38nKx9VQKiJm1JP50tX.jpg&width=400&height=400&type=track",
+      "page": "https://freemusicarchive.org/music/sunnyscy/single/sunset-ride/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Andrew R Codeman",
+      "title": "Usual Flight",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=album_image%2FBzvPQRq55ZPh9eEqBAKHw1G3iAwUOqbYGH3hwkAI.jpg&width=400&height=400&type=album",
+      "page": "https://freemusicarchive.org/music/Andrew_Codeman/Neon_Wind/usual-flight/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Andrew R Codeman",
+      "title": "Rolling toward the edge",
+      "stations": [
+        "neon-pulse"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=album_image%2F83SeYBfC6lZFp9UmHF4YZet3luMstVaqo9PTKuhj.jpg&width=400&height=400&type=album",
+      "page": "https://freemusicarchive.org/music/Andrew_Codeman/road-to-the-land/rolling-toward-the-edge/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Lee Rosevere",
+      "title": "Arcade Montage",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "page": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/arcade-montage/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Jahzzar",
+      "title": "Out of School",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=images%2Falbums%2FJahzzar_-_Travellers_Guide_-_20120326162547357.jpg&width=400&height=400&type=album",
+      "page": "https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/Out_of_School/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Jahzzar",
+      "title": "FM",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=images%2Ftracks%2FTrack_-_20121015144311944&width=400&height=400&type=track",
+      "page": "https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/02_-_Jahzzar_-_FM/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Loyalty Freak Music",
+      "title": "You know why",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=images%2Ftracks%2FTrack_-_20170923132721465&width=400&height=400&type=track",
+      "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_04_You_know_why/"
+    },
+    {
+      "kind": "cover",
+      "artist": "Loyalty Freak Music",
+      "title": "Chillin with a drink at the club",
+      "stations": [
+        "lofi-drift"
+      ],
+      "url": "https://freemusicarchive.org/image/?file=images%2Ftracks%2FTrack_-_20170923132706887&width=400&height=400&type=track",
+      "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_03_Chillin_with_a_drink_at_the_club/"
+    }
+  ]
+}

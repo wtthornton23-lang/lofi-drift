@@ -1,0 +1,6 @@
+{
+  "updated_at": "2026-08-30T21:05:57+01:00",
+  "_contract": "Listener likes. One event per like/unlike we actually received. Never invent counts. Curator uses title/artist/mood to hunt more. Dump Netlify form `track-likes` into events. localStorage is this-browser only until dumped.",
+  "form_name": "track-likes",
+  "events": []
+}

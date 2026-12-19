@@ -1,0 +1,219 @@
+{
+  "_note": "Sourced artist trivia for FREQUENCY. Curator writes this when logging tracks. Producer may pull on-air facts from here only. If a field is null, do not invent it.",
+  "artists": [
+    {
+      "artist": "HoliznaCC0",
+      "also_known_as": [
+        "Holizna"
+      ],
+      "hometown": "Pittsburgh, Pennsylvania",
+      "hometown_source_url": "https://holiznacc0.bandcamp.com/",
+      "fact": "Dedicated the archive to CC0 so people can use the beats and lyrics however they want, including without credit.",
+      "fact_source_url": "https://holiznacc0.bandcamp.com/",
+      "on_air_line": "HoliznaCC0 works out of Pittsburgh. Put the whole archive in the public domain on purpose.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "neon-pulse",
+        "lofi-drift"
+      ]
+    },
+    {
+      "artist": "1000 Handz",
+      "also_known_as": [],
+      "hometown": "Toronto, Ontario",
+      "hometown_source_url": "https://1000handz.bandcamp.com/",
+      "fact": "Dance, house, and drum-and-bass producer from Toronto. Public IG handle on the Bandcamp page is @prodby1000.",
+      "fact_source_url": "https://1000handz.bandcamp.com/",
+      "on_air_line": "1000 Handz is out of Toronto. House and drum-and-bass first, synthwave when it fits.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "neon-pulse"
+      ]
+    },
+    {
+      "artist": "JMHBM",
+      "also_known_as": [
+        "Johnathon M. Horner",
+        "Beat Mekanik"
+      ],
+      "hometown": "Fortuna, California",
+      "hometown_source_url": "https://johnathonhorner.bandcamp.com/",
+      "fact": "Wrote Welcome to Fortuna as a theme for Fortuna, CA.",
+      "fact_source_url": "https://freemusicarchive.org/music/beat-mekanik/single/welcome-to-fortuna/",
+      "on_air_line": "JMHBM is Johnathon Horner in Fortuna, California. He wrote the town its own theme.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "neon-pulse"
+      ]
+    },
+    {
+      "artist": "Kevin MacLeod",
+      "also_known_as": [
+        "incompetech"
+      ],
+      "hometown": "Green Bay, Wisconsin",
+      "hometown_source_url": "https://www.imdb.com/name/nm1930572/",
+      "fact": "Puts the Incompetech catalog out under CC BY 4.0 and says it can be used on streaming sites with credit.",
+      "fact_source_url": "https://incompetech.com/music/royalty-free/faq.html",
+      "on_air_line": "Kevin MacLeod, Green Bay. Built Incompetech so the cues could travel if you say his name.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "neon-pulse"
+      ]
+    },
+    {
+      "artist": "wekont",
+      "also_known_as": [],
+      "hometown": null,
+      "hometown_source_url": null,
+      "fact": "Publishes retrowave and synthwave instrumentals on Free Music Archive under CC BY 4.0, marked instrumental and not AI-generated on the track pages.",
+      "fact_source_url": "https://freemusicarchive.org/music/wekont/single/runner2088mp3/",
+      "on_air_line": "wekont puts retrowave instrumentals on the Free Music Archive as CC BY.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "neon-pulse"
+      ]
+    },
+    {
+      "artist": "Shane Ivers",
+      "also_known_as": [
+        "Silverman Sound",
+        "Silverman Sound Studios"
+      ],
+      "hometown": null,
+      "hometown_source_url": null,
+      "fact": "Runs Silverman Sound Studios. The library is CC BY 4.0 and the site says it can be used on radio if you credit silvermansound.com.",
+      "fact_source_url": "https://www.silvermansound.com/",
+      "on_air_line": "Shane Ivers built Silverman Sound so the cues could go on radio if you say the site name.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "neon-pulse"
+      ]
+    },
+    {
+      "artist": "Rolemusic",
+      "also_known_as": [],
+      "hometown": "south of Spain",
+      "hometown_source_url": "https://freemusicarchive.org/music/Rolemusic/bio",
+      "fact": "Chiptune musician. Writes on old machines such as Spectrum or Game Boy. Enthalpy was made on a Game Boy Color.",
+      "fact_source_url": "https://freemusicarchive.org/music/Rolemusic/bio",
+      "on_air_line": "Rolemusic works in the south of Spain, writing chiptune on a Game Boy.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "neon-pulse"
+      ]
+    },
+    {
+      "artist": "Lee Rosevere",
+      "also_known_as": [],
+      "hometown": "Charlottetown, Prince Edward Island",
+      "hometown_source_url": "https://leerosevere.bandcamp.com/",
+      "fact": "Lists Charlottetown, Prince Edward Island on Bandcamp. Music for Podcasts beats on FMA are CC BY 4.0.",
+      "fact_source_url": "https://leerosevere.bandcamp.com/",
+      "on_air_line": "Lee Rosevere is in Charlottetown. Makes those quiet podcast-hour beats.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "lofi-drift"
+      ]
+    },
+    {
+      "artist": "Broke For Free",
+      "also_known_as": [
+        "Thomas Cascino"
+      ],
+      "hometown": "Northern California",
+      "hometown_source_url": "https://freemusicarchive.org/music/Broke_For_Free/",
+      "fact": "FMA header: nostalgic, feel-good instrumentals from Northern California. Directionless EP is CC BY 3.0.",
+      "fact_source_url": "https://freemusicarchive.org/music/Broke_For_Free/",
+      "on_air_line": "Broke For Free is Northern California. Night Owl comes from the Directionless EP.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "lofi-drift"
+      ]
+    },
+    {
+      "artist": "Loyalty Freak Music",
+      "also_known_as": [
+        "Rrrrrose",
+        "Rrrrrose Azerty"
+      ],
+      "hometown": "Marseille, France",
+      "hometown_source_url": "https://chezmonplaisir.bandcamp.com/",
+      "fact": "Bandcamp: Rrrrrose - Loyalty Freak Music, Marseille. FMA bio: utilitarian CC0, do whatever you want with it.",
+      "fact_source_url": "https://chezmonplaisir.bandcamp.com/",
+      "on_air_line": "Loyalty Freak Music is Rrrrrose in Marseille. Put the beats in the public domain on purpose.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "lofi-drift"
+      ]
+    },
+    {
+      "artist": "Jahzzar",
+      "also_known_as": [
+        "Javier Suarez"
+      ],
+      "hometown": null,
+      "hometown_source_url": null,
+      "fact": "Jahzzar is Javier Suarez's betterwithmusic.com project: original CC music for films, shorts, animation, ads, and other audiovisual work.",
+      "fact_source_url": "https://freemusicarchive.org/music/Jahzzar/bio",
+      "on_air_line": "Jahzzar is Javier Suarez. Builds CC scores at betterwithmusic.com.",
+      "spotify": null,
+      "usable_on_air": true,
+      "stations": [
+        "lofi-drift"
+      ]
+    },
+    {
+      "artist": "Art Flower",
+      "hometown": null,
+      "hometown_source_url": null,
+      "fact": "FMA artist page spotlight copy: Progressive Rock, Jazz Rock, Instrumental music with real guitars, basses, keys and synths, NO AI.",
+      "fact_source_url": "https://freemusicarchive.org/music/art-flower/",
+      "on_air_line": "Art Flower on FMA: live-played guitars, keys and synths. They stamp the page NO AI.",
+      "spotify": null,
+      "usable_on_air": true,
+      "also_known_as": [],
+      "stations": [
+        "neon-pulse"
+      ]
+    },
+    {
+      "artist": "SunnyScy",
+      "hometown": null,
+      "hometown_source_url": null,
+      "fact": "FMA bio: Hey there, I'm SunnScy! Welcome to my page. I create music perfect for everyday listening and content creation.",
+      "fact_source_url": "https://freemusicarchive.org/music/sunnyscy/bio",
+      "on_air_line": "SunnyScy on FMA. Bio says the tracks are for everyday listening and content creation.",
+      "spotify": null,
+      "usable_on_air": true,
+      "also_known_as": [],
+      "stations": [
+        "neon-pulse"
+      ]
+    },
+    {
+      "artist": "Andrew R Codeman",
+      "hometown": "Auckland, New Zealand",
+      "hometown_source_url": "https://freemusicarchive.org/music/Andrew_Codeman/",
+      "fact": "FMA artist page lists Auckland, NZ and a 2018 album titled Neon Wind. Bandcamp at andrewcodeman.bandcamp.com also shows Auckland, New Zealand.",
+      "fact_source_url": "https://freemusicarchive.org/music/Andrew_Codeman/",
+      "on_air_line": "Andrew R Codeman, Auckland. Neon Wind is the 2018 set.",
+      "spotify": null,
+      "usable_on_air": true,
+      "also_known_as": [],
+      "stations": [
+        "neon-pulse"
+      ]
+    }
+  ]
+}

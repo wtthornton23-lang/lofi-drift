@@ -1,0 +1,1095 @@
+{
+  "tracks": [
+    {
+      "title": "Going Home",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/going-home-1/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/A2wkTlwDzEslWVphsJpMzfC3UfNx0VGSL4sRmUSi.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 204,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Going Home by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/going-home-1/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 0
+    },
+    {
+      "title": "Warm Fuzz ( LoFi , Retro )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/warm-fuzz-lofi-retro/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/Qrd0JkjTC7XXJwtS6LvCHIJ9K1FLXewdrYOQHhc5.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 173,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Warm Fuzz ( LoFi , Retro ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/warm-fuzz-lofi-retro/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 1
+    },
+    {
+      "title": "Late Night Tales",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/late-night-tales/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/lyFlRgwRR4IUA14xEpHeoOpYPGffUeS8NUZ4Fddk.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 94,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Late Night Tales by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/late-night-tales/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 2
+    },
+    {
+      "title": "Lucid ( Lofi , Dreamy , Chill )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/lucid-lofi-dreamy-chill/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/je7RethXWuduCoRV6Gq3w25yDXvxYnnOWt5OGlgv.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 145,
+      "bpm": null,
+      "mood": "dreamy-chill",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Lucid ( Lofi , Dreamy , Chill ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/lucid-lofi-dreamy-chill/",
+      "origin": "lofi-drift",
+      "vibe": "dreamy-chill",
+      "feed_position": 3
+    },
+    {
+      "title": "Let That Sink In",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/let-that-sink-in/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/sBtjbqulVzkRYE9RFWB9tRz6tFAW8lXIGX7i7ple.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 125,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Let That Sink In by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/let-that-sink-in/",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 4
+    },
+    {
+      "title": "Waiting Around ( LoFi , Calm )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/waiting-around-lofi-calm/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/aVNvUkfJVw1NI9zHSC3I8d760YbwCt31a3Wi6Ydl.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 152,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Waiting Around ( LoFi , Calm ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/waiting-around-lofi-calm/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 5
+    },
+    {
+      "title": "Evening Glow",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/evening-glow/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/u32ShHGMDlJDRg11fuHtwFz4kvtzAN3ZEH91pQUO.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 161,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Evening Glow by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/evening-glow/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 6
+    },
+    {
+      "title": "Bubbles ( Lofi , Bright , Relaxed )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/zh5usndkyEfVvKOz8dvsrCd1Ga0jfz4xIcLUendD.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 148,
+      "bpm": null,
+      "mood": "bright-chill",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Bubbles ( Lofi , Bright , Relaxed ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/",
+      "origin": "lofi-drift",
+      "vibe": "bright-chill",
+      "feed_position": 7
+    },
+    {
+      "title": "Last Call",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/last-call/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/ll1X0eGzdK3aBvaPPQvBL9NUDdlloYLKNRgGjg0V.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 175,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Last Call by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/last-call/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 8
+    },
+    {
+      "title": "Dreamshifter ( Lofi , Relaxed , Nostalgic )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/dreamshifter-lofi-relaxed-nostalgic/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/u3xjENJMKOtoKQIL2wFKohuXvNimTXRPWLldST7m.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 157,
+      "bpm": null,
+      "mood": "nostalgic",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Dreamshifter ( Lofi , Relaxed , Nostalgic ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/dreamshifter-lofi-relaxed-nostalgic/",
+      "origin": "lofi-drift",
+      "vibe": "nostalgic",
+      "feed_position": 9
+    },
+    {
+      "title": "Sad Marimba Planet",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/sad-marimba-planet/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/46pb4LzZJW3TCMBefjth6Dye3UcPqWQZXD0JHWQt.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 105,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Sad Marimba Planet by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/sad-marimba-planet/",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 10
+    },
+    {
+      "title": "Coexistenz",
+      "artist": "Loyalty Freak Music",
+      "source_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_01_Coexistenz/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_01_-_Coexistenz.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 156,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Coexistenz by Loyalty Freak Music. CC0 1.0. https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_01_Coexistenz/",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 11
+    },
+    {
+      "title": "Heat Haze",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/heat-haze/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/1zYPaZb2ZLg5xA7CsQtQDAkLZHY0vJEKXL6Eic70.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 195,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Heat Haze by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/heat-haze/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 12
+    },
+    {
+      "title": "Tokyo Sunset ( Lofi , Peaceful , Soft )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/tokyo-sunset-lofi-peaceful-soft/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/Xnd9Hr5AVzB68IlWcImKtXPlwCePD2G2m8ZFSVj4.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 139,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Tokyo Sunset ( Lofi , Peaceful , Soft ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/tokyo-sunset-lofi-peaceful-soft/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 13
+    },
+    {
+      "title": "Looking Back",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/looking-back-3/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/nNa0m9lfBCnV9EbjnBjgtsoeO0Wk0ndPSsHWfbii.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 143,
+      "bpm": null,
+      "mood": "chill-beats",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Looking Back by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/looking-back-3/",
+      "origin": "lofi-drift",
+      "vibe": "chill-beats",
+      "feed_position": 14
+    },
+    {
+      "title": "Everyone",
+      "artist": "Loyalty Freak Music",
+      "source_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_02_Everyone/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_02_-_Everyone.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 289,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Everyone by Loyalty Freak Music. CC0 1.0. https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_02_Everyone/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 15
+    },
+    {
+      "title": "Arcade Montage",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/arcade-montage/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/kCIQvQVfTsLnNvmMkFVOwThUeoicIgKUCWi1qDIn.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 127,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Arcade Montage by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/arcade-montage/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 16
+    },
+    {
+      "title": "Siesta",
+      "artist": "Jahzzar",
+      "source_url": "https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/Siesta/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Jahzzar/Travellers_Guide_Excerpt/Jahzzar_-_05_-_Siesta.mp3",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "allowed_use": "stream+attribution+sharealike",
+      "duration_s": 140,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Siesta by Jahzzar. CC BY-SA 3.0. https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/Siesta/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 17
+    },
+    {
+      "title": "Places Unseen",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/places-unseen/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/bh3UeFF67LRDMNteTGGI3S0XtVGtEkkVFdRIBoBr.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 262,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Places Unseen by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/places-unseen/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 18
+    },
+    {
+      "title": "Peaceful Drift ( Lofi , Nostalgic , Calm )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/peaceful-drift-lofi-nostalgic-calm/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/SQvtLguk6S1VSthv0oXWycoB6ipUS0pt8jzAxxPq.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 128,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Peaceful Drift ( Lofi , Nostalgic , Calm ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/peaceful-drift-lofi-nostalgic-calm/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 19
+    },
+    {
+      "title": "Thinking It Over",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/thinking-it-over/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/YSZhHgMbhkQJsGACtz5s7iENmKj0OXXKw88anKm2.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 84,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Thinking It Over by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/thinking-it-over/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 20
+    },
+    {
+      "title": "Night Owl",
+      "artist": "Broke For Free",
+      "source_url": "https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_01_Night_Owl/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/WFMU/Broke_For_Free/Directionless_EP/Broke_For_Free_-_01_-_Night_Owl.mp3",
+      "license_name": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 194,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Night Owl by Broke For Free. CC BY 3.0. https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_01_Night_Owl/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 21
+    },
+    {
+      "title": "New Day",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/new-day-1/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/RGx0OybysBm4Jk03k3XREGUjrKSaJ7BXvx0fbnT3.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 197,
+      "bpm": null,
+      "mood": "bright-chill",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "New Day by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/new-day-1/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "bright-chill",
+      "feed_position": 22
+    },
+    {
+      "title": "Traveling in your mind",
+      "artist": "Loyalty Freak Music",
+      "source_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_05_Traveling_in_your_mind/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_05_-_Traveling_in_your_mind.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 237,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Traveling in your mind by Loyalty Freak Music. CC0 1.0. https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_05_Traveling_in_your_mind/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 23
+    },
+    {
+      "title": "Content",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/content/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/TXzkPh3n19o5bHI0kRbbtUlYdf4V6mEkIZwD22f1.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 144,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Content by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/content/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 24
+    },
+    {
+      "title": "Out of School",
+      "artist": "Jahzzar",
+      "source_url": "https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/Out_of_School/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Jahzzar/Travellers_Guide_Excerpt/Jahzzar_-_01_-_Out_of_School.mp3",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "allowed_use": "stream+attribution+sharealike",
+      "duration_s": 215,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Out of School by Jahzzar. CC BY-SA 3.0. https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/Out_of_School/",
+      "cover_url": "https://freemusicarchive.org/image/?file=images%2Falbums%2FJahzzar_-_Travellers_Guide_-_20120326162547357.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 25
+    },
+    {
+      "title": "Start the Day",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/start-the-day/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/eK76Z5EN08hloAZgyENwF1nmVFY3TXBAsgJ66Swy.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 120,
+      "bpm": null,
+      "mood": "bright-chill",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Start the Day by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/start-the-day/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "bright-chill",
+      "feed_position": 26
+    },
+    {
+      "title": "Still Life ( Lofi , Chill , Nostalgic )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/still-life-lofi-chill-nostalgic/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/X2xAunfMENT4KSm1XpnQC2qUUC4hcMVbDXBMw9GI.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 135,
+      "bpm": null,
+      "mood": "nostalgic",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Still Life ( Lofi , Chill , Nostalgic ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/still-life-lofi-chill-nostalgic/",
+      "origin": "lofi-drift",
+      "vibe": "nostalgic",
+      "feed_position": 27
+    },
+    {
+      "title": "Credit Roll",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/credit-roll/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/ZMEl2zqyEPSH8iQHGb1qNq6NBUPv6yGQOTjHIDgD.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 118,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Credit Roll by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/credit-roll/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 28
+    },
+    {
+      "title": "My Always Mood",
+      "artist": "Broke For Free",
+      "source_url": "https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_02_My_Always_Mood/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/WFMU/Broke_For_Free/Directionless_EP/Broke_For_Free_-_02_-_My_Always_Mood.mp3",
+      "license_name": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 189,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "My Always Mood by Broke For Free. CC BY 3.0. https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_02_My_Always_Mood/",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 29
+    },
+    {
+      "title": "Glass Android",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/glass-android/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/2GgMT2TMKGBz2ljd4k5QXkGbjgEYRxqKHwNyJKqe.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 100,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Glass Android by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/glass-android/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 30
+    },
+    {
+      "title": "People are spinning",
+      "artist": "Loyalty Freak Music",
+      "source_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_06_People_are_spinning/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_06_-_People_are_spinning.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 237,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "People are spinning by Loyalty Freak Music. CC0 1.0. https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_06_People_are_spinning/",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 31
+    },
+    {
+      "title": "Going in circles",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/going-in-circles/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/Js6YTMj3eAl0d0IoUiCt3ASZAQFNjd2NH9QloLTY.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 200,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Going in circles by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/going-in-circles/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 32
+    },
+    {
+      "title": "FM",
+      "artist": "Jahzzar",
+      "source_url": "https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/02_-_Jahzzar_-_FM/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Jahzzar/Travellers_Guide_Excerpt/Jahzzar_-_02_-_FM.mp3",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "allowed_use": "stream+attribution+sharealike",
+      "duration_s": 135,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "FM by Jahzzar. CC BY-SA 3.0. https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/02_-_Jahzzar_-_FM/",
+      "cover_url": "https://freemusicarchive.org/image/?file=images%2Ftracks%2FTrack_-_20121015144311944&width=400&height=400&type=track",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 33
+    },
+    {
+      "title": "Keep Trying",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/keep-trying/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/X7hEtwqTcZOGukgiKryuP6hjXyWrL81xhN7h8HQW.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 159,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Keep Trying by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/keep-trying/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 34
+    },
+    {
+      "title": "Birds ( LoFi , Chill )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/birds-lofi-chill/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/BmyGmEp4zz8Ylei2chsvoO4B4P80jWaF8K4bppSF.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 170,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Birds ( LoFi , Chill ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/birds-lofi-chill/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 35
+    },
+    {
+      "title": "Southside",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/southside/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/U3jmGunJOjit77fHm2ePWlVVEoaZhpkUHJW5kyXx.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 195,
+      "bpm": null,
+      "mood": "chill-beats",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Southside by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/southside/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "chill-beats",
+      "feed_position": 36
+    },
+    {
+      "title": "Day Bird",
+      "artist": "Broke For Free",
+      "source_url": "https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_03_Day_Bird/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/WFMU/Broke_For_Free/Directionless_EP/Broke_For_Free_-_03_-_Day_Bird.mp3",
+      "license_name": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 223,
+      "bpm": null,
+      "mood": "bright-chill",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Day Bird by Broke For Free. CC BY 3.0. https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_03_Day_Bird/",
+      "origin": "lofi-drift",
+      "vibe": "bright-chill",
+      "feed_position": 37
+    },
+    {
+      "title": "Try Anything Once",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/try-anything-once/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/y08cz65Um2fOFWId8XJbo7MPTxCen386WTmkhPxk.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 124,
+      "bpm": null,
+      "mood": "bright-chill",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Try Anything Once by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/try-anything-once/",
+      "cover_url": "https://freemusicarchive.org/image/?file=album_image%2FpTE4UK0NBXoaWYPEuoygbiIxg9LO2ltFxvsT54Rm.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "bright-chill",
+      "feed_position": 38
+    },
+    {
+      "title": "Monarch of the street",
+      "artist": "Loyalty Freak Music",
+      "source_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_07_Monarch_of_the_street/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_07_-_Monarch_of_the_street.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 224,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Monarch of the street by Loyalty Freak Music. CC0 1.0. https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_07_Monarch_of_the_street/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 39
+    },
+    {
+      "title": "More On That Later",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/more-on-that-later/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/GM9JuyTBfYASq1VHAkWPeYsHk3KhECE0zV1SbyRm.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 124,
+      "mood": "chill-beats",
+      "bpm": null,
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "More On That Later by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/more-on-that-later/",
+      "origin": "lofi-drift",
+      "vibe": "chill-beats",
+      "added": "2026-12-19",
+      "feed_position": 40
+    },
+    {
+      "title": "Storyteller",
+      "artist": "Jahzzar",
+      "source_url": "https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/04_-_Jahzzar_-_Storyteller/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Jahzzar/Travellers_Guide_Excerpt/Jahzzar_-_04_-_Storyteller.mp3",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "allowed_use": "stream+attribution+sharealike",
+      "duration_s": 305,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Storyteller by Jahzzar. CC BY-SA 3.0. https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/04_-_Jahzzar_-_Storyteller/",
+      "cover_url": "https://freemusicarchive.org/image/?file=images%2Ftracks%2FTrack_-_20121015144447838&width=400&height=400&type=track",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 41
+    },
+    {
+      "title": "Calm Currents ( Lofi , Relax , Calm )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/calm-currents-lofi-relax-calm/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/4rKapZUMNnNSPAOvpjlfSH6B5Ib8rgEWdvjnM7C6.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 148,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Calm Currents ( Lofi , Relax , Calm ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/calm-currents-lofi-relax-calm/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 42
+    },
+    {
+      "title": "My Luck",
+      "artist": "Broke For Free",
+      "source_url": "https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_04_My_Luck/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/WFMU/Broke_For_Free/Directionless_EP/Broke_For_Free_-_04_-_My_Luck.mp3",
+      "license_name": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 323,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "My Luck by Broke For Free. CC BY 3.0. https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_04_My_Luck/",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 43
+    },
+    {
+      "title": "You know why",
+      "artist": "Loyalty Freak Music",
+      "source_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_04_You_know_why/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_04_-_You_know_why.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 268,
+      "bpm": null,
+      "mood": "late-quiet",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "You know why by Loyalty Freak Music. CC0 1.0. https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_04_You_know_why/",
+      "cover_url": "https://freemusicarchive.org/image/?file=images%2Ftracks%2FTrack_-_20170923132721465&width=400&height=400&type=track",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "feed_position": 44
+    },
+    {
+      "title": "As I Was Saying",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/as-i-was-saying/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/eodRS1GWMbcZfQR1xPIYccSoy12HIYXEists7VOm.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 99,
+      "mood": "chill-beats",
+      "bpm": null,
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "As I Was Saying by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/as-i-was-saying/",
+      "origin": "lofi-drift",
+      "vibe": "chill-beats",
+      "added": "2026-12-19",
+      "feed_position": 45
+    },
+    {
+      "title": "Echoes",
+      "artist": "Jahzzar",
+      "source_url": "https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/Echoes/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Jahzzar/Travellers_Guide_Excerpt/Jahzzar_-_06_-_Echoes.mp3",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "allowed_use": "stream+attribution+sharealike",
+      "duration_s": 199,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Echoes by Jahzzar. CC BY-SA 3.0. https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/Echoes/",
+      "cover_url": "https://freemusicarchive.org/image/?file=images%2Falbums%2FJahzzar_-_Travellers_Guide_-_20120326162547357.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 46
+    },
+    {
+      "title": "Shimmer ( LoFi , Chill )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/shimmer-lofi-chill/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/JX8dB2Y2tCty4tibXtqqd04m1IVgPegvzOeLOSzP.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 181,
+      "mood": "chill",
+      "bpm": null,
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Shimmer ( LoFi , Chill ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/shimmer-lofi-chill/",
+      "origin": "lofi-drift",
+      "vibe": "chill",
+      "added": "2026-12-19",
+      "feed_position": 47
+    },
+    {
+      "title": "Mell's Parade",
+      "artist": "Broke For Free",
+      "source_url": "https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_05_Mells_Parade/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/WFMU/Broke_For_Free/Directionless_EP/Broke_For_Free_-_05_-_Mells_Parade.mp3",
+      "license_name": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 198,
+      "bpm": null,
+      "mood": "bright-chill",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Mell's Parade by Broke For Free. CC BY 3.0. https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_05_Mells_Parade/",
+      "origin": "lofi-drift",
+      "vibe": "bright-chill",
+      "feed_position": 48
+    },
+    {
+      "title": "Chillin with a drink at the club",
+      "artist": "Loyalty Freak Music",
+      "source_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_03_Chillin_with_a_drink_at_the_club/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_03_-_Chillin_with_a_drink_at_the_club.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 223,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Chillin with a drink at the club by Loyalty Freak Music. CC0 1.0. https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE/Loyalty_Freak_Music_-_TO_CHILL_AND_STAY_AWAKE_-_03_Chillin_with_a_drink_at_the_club/",
+      "cover_url": "https://freemusicarchive.org/image/?file=images%2Ftracks%2FTrack_-_20170923132706887&width=400&height=400&type=track",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 49
+    },
+    {
+      "title": "Tech Toys",
+      "artist": "Lee Rosevere",
+      "source_url": "https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/tech-toys/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/1QZoeHRpoqBX8nZNbInsXdOtScqP2LjlUB2Peo4d.mp3",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 153,
+      "mood": "chill-beats",
+      "bpm": null,
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Tech Toys by Lee Rosevere. CC BY 4.0. https://freemusicarchive.org/music/lee-rosevere/music-for-podcasts-beats/tech-toys/",
+      "origin": "lofi-drift",
+      "vibe": "chill-beats",
+      "added": "2026-12-19",
+      "feed_position": 50
+    },
+    {
+      "title": "So Easy",
+      "artist": "Jahzzar",
+      "source_url": "https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/So_Easy/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Jahzzar/Travellers_Guide_Excerpt/Jahzzar_-_09_-_So_Easy.mp3",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "allowed_use": "stream+attribution+sharealike",
+      "duration_s": 138,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "So Easy by Jahzzar. CC BY-SA 3.0. https://freemusicarchive.org/music/Jahzzar/Travellers_Guide/So_Easy/",
+      "cover_url": "https://freemusicarchive.org/image/?file=images%2Falbums%2FJahzzar_-_Travellers_Guide_-_20120326162547357.jpg&width=400&height=400&type=album",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 51
+    },
+    {
+      "title": "Ease into Night ( Lofi , Relax , Chill )",
+      "artist": "HoliznaCC0",
+      "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/ease-into-night-lofi-relax-chill/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/XobMN43VCXdGmXCTuVc964P0O4gzMe0p2RoPTLKC.mp3",
+      "license_name": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "allowed_use": "public-domain",
+      "duration_s": 152,
+      "mood": "late-quiet",
+      "bpm": null,
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Ease into Night ( Lofi , Relax , Chill ) by HoliznaCC0. CC0 1.0. https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/ease-into-night-lofi-relax-chill/",
+      "origin": "lofi-drift",
+      "vibe": "late-quiet",
+      "added": "2026-12-19",
+      "feed_position": 52
+    },
+    {
+      "title": "Only Instrumental",
+      "artist": "Broke For Free",
+      "source_url": "https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_06_Only_Instrumental/",
+      "file_url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/WFMU/Broke_For_Free/Directionless_EP/Broke_For_Free_-_06_-_Only_Instrumental.mp3",
+      "license_name": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "allowed_use": "stream+attribution",
+      "duration_s": 159,
+      "bpm": null,
+      "mood": "calm",
+      "stations": [
+        "lofi-drift"
+      ],
+      "attribution": "Only Instrumental by Broke For Free. CC BY 3.0. https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_06_Only_Instrumental/",
+      "origin": "lofi-drift",
+      "vibe": "calm",
+      "feed_position": 53
+    }
+  ],
+  "_schema": {
+    "description": "FREQUENCY catalog. tracks starts empty. Curator appends only after ops/LICENSE-POLICY.md passes on that specific page. Never invent titles, artists, licenses, durations, BPM, or plays. If it cannot be named and linked, it does not exist.",
+    "track_fields": {
+      "title": "string — title as stated on the source page",
+      "artist": "string — artist/composer as stated on the source page",
+      "source_url": "string — URL Curator actually opened (track page or direct file)",
+      "license_name": "string — named license (e.g. CC BY 3.0, CC0 1.0, Public Domain)",
+      "license_url": "string — license deed or page that states the grant; required",
+      "allowed_use": "string — literal grant relied on; must cover streaming if we would stream (e.g. stream+attribution)",
+      "duration_s": "number — seconds from file or source page; do not guess",
+      "bpm": "number|null — only if stated or measured from the file; otherwise null",
+      "mood": "string — short curator tag, not marketing copy",
+      "stations": "array of string — station ids that may play it (neon-pulse, lofi-drift)",
+      "attribution": "string — exact credit for Now Playing and for the host talk line"
+    },
+    "required": [
+      "title",
+      "artist",
+      "source_url",
+      "license_name",
+      "license_url",
+      "allowed_use",
+      "duration_s",
+      "bpm",
+      "mood",
+      "stations",
+      "attribution"
+    ]
+  },
+  "feed": {
+    "station_id": "lofi-drift",
+    "name": "Lofi Drift",
+    "network": "Grokbot Radio",
+    "mode": "single-feed",
+    "loop": true,
+    "clock": "shared 24/7 clock: position = (unix_seconds - 0) mod sum(duration_s) over tracks in feed_position order",
+    "track_count": 54,
+    "duration_s": 9288,
+    "order_note": "Deterministic artist-spread order (largest remaining artist first, never the same artist twice in a row, including loop wrap). 2026-12-19: 5 new licence-cleared Lofi Drift tracks added (2 HoliznaCC0 CC0, 3 Lee Rosevere CC BY 4.0). Neon Pulse dropped from the live feed per Will; Neon Pulse tracks remain only in backups/2026-12-19-pre-single-feed/.",
+    "updated": "2026-12-19"
+  }
+}
